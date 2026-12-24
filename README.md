@@ -113,7 +113,7 @@ Each dataset directory contains `scores.csv`, `gains.csv`, `test_losses.csv` and
 
 ## Figures and manuscript
 
-The included vector figures can be used without rerunning experiments. To regenerate figure assets from the included scripts, run from the repository root:
+The vector figures can be used without rerunning experiments. To regenerate figure assets from the included scripts, run from the repository root:
 
 ```bash
 python tools/generate_rev8_figures.py
@@ -123,25 +123,7 @@ python tools/generate_rev10_folding_figures.py
 
 These commands may overwrite figure files. Use a separate working copy when preserving the archived snapshot.
 
-To rebuild the archived Rev13 manuscript, install a TeX distribution and run:
-
-```bash
-bash build_paper_v32_rev13.sh
-```
-
-For the HDSR version, install `hdsr.cls` and its dependencies, including Biber and BibLaTeX. Run:
-
-```bash
-cd paper/HDSR
-pdflatex -interaction=nonstopmode -halt-on-error SpaceTime_Matrix_HDSR_Final_Review.tex
-biber SpaceTime_Matrix_HDSR_Final_Review
-pdflatex -interaction=nonstopmode -halt-on-error SpaceTime_Matrix_HDSR_Final_Review.tex
-pdflatex -interaction=nonstopmode -halt-on-error SpaceTime_Matrix_HDSR_Final_Review.tex
-```
-
-The HDSR source references the shared figures in `paper/figures/`. The archived build script supports an article fallback when HDSR is unavailable.
-
-## Interpretation and reproducibility
+### **Interpretation and reproducibility**
 
 - Theoretical claims are tied to the hypotheses and comparison classes in the manuscript.
 - Controlled examples isolate specified mechanisms. The chronological studies report both favorable and unfavorable comparisons.
