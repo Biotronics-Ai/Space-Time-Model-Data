@@ -4,7 +4,7 @@
 
 A variable-dimensional matrix formalism for evolving spaces, folding operations, information retention, topology and dynamical interactions. This repository contains the manuscript sources, figures, validation code, saved results and an executed notebook.
 
-**Author:** Onur Kavrık  
+**Author:** Onur Kavrık
 **Maintainer:** [Biotronics AI](https://biotronics.ai)
 
 ## Cite this work
@@ -33,19 +33,15 @@ The repository separates mathematical statements, controlled simulations and dat
 
 ## Repository layout
 
-| Path | Contents |
-|---|---|
-| `paper/HDSR/` | Latest editorial HDSR LaTeX source and bibliography. |
-| `paper/SpaceTime_Matrix_Framework_v32_rev13.pdf` | Archived Rev13 compiled manuscript. |
-| `paper/SpaceTime_Matrix_Framework_v32_rev13.tex` | Archived Rev13 source corresponding to the earlier build. |
-| `paper/figures/` | Vector PDF figures used by the manuscripts. |
-| `validation/` | Experiment scripts, tests, protocols and dependency pins. |
+| Path                      | Contents                                                          |
+| ------------------------- | ----------------------------------------------------------------- |
+| `validation/`           | Experiment scripts, tests, protocols and dependency pins.         |
 | `validation/notebooks/` | Executed notebook for reviewing saved results without retraining. |
-| `validation/outputs/` | CSV, JSON and test logs, including earlier exploratory outputs. |
-| `validation/prior/` | Historical Rev5 validation archive. |
-| `tools/` | Selected numerical audit and figure-generation scripts. |
-| `PROOF_AUDIT_REV13.md` | Scope and results of the selected proof and numerical audit. |
-| `MANIFEST_SHA256.txt` | SHA-256 checksums of the distributed files. |
+| `validation/outputs/`   | CSV, JSON and test logs, including earlier exploratory outputs.   |
+| `validation/prior/`     | Historical Rev5 validation archive.                               |
+| `tools/`                | Selected numerical audit and figure-generation scripts.           |
+| `PROOF_AUDIT_REV13.md`  | Scope and results of the selected proof and numerical audit.      |
+| `MANIFEST_SHA256.txt`   | SHA-256 checksums of the distributed files.                       |
 
 The HDSR source incorporates editorial revisions to the Rev13 manuscript. The archived Rev13 PDF is an earlier build. Compile the HDSR source with the journal class to obtain the corresponding layout.
 
