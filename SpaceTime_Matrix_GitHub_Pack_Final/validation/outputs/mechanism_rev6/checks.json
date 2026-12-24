@@ -1,0 +1,8 @@
+{
+  "dimer_max_error": 6.661338147750939e-16,
+  "quantum_mechanism_off": {
+    "structures": 488,
+    "max_operator_difference": 0.0
+  },
+  "note": "Exact finite mode model; no experimental data."
+}

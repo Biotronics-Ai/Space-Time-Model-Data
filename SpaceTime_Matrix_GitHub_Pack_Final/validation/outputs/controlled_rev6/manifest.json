@@ -1,0 +1,15 @@
+{
+  "seed": 20261226,
+  "vertices": 7,
+  "faces": 8,
+  "groups": 122,
+  "structures": 488,
+  "split_counts": {
+    "train": 292,
+    "test": 100,
+    "validation": 96
+  },
+  "construction_seconds": 0.8111237019993496,
+  "null": "K=0 removes all face terms; no topology dependence of quantum evolution",
+  "scope": "Synthetic engineered mechanisms, not measured entanglement or real data."
+}

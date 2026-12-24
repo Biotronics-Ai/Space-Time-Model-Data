@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the following metadata."
+type: misc
+title: "A Formalism for Variable-Dimensional Space-Time: Information, Topology, and Quantum Dynamics"
+authors:
+  - family-names: "Kavrık"
+    given-names: "Onur"
+year: 2026
+doi: 10.5281/zenodo.25605332
+url: "https://doi.org/10.5281/zenodo.25605332"
+repository-code: "https://github.com/Biotronics-Ai/Space-Time-Model-Data"

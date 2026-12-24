@@ -1,0 +1,5 @@
+{
+  "episodes": 500,
+  "max_negativity_error": 2.220446049250313e-16,
+  "note": "Ordered depolarizing channels. A skip edge summarizes a composite channel."
+}

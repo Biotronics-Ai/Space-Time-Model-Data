@@ -1,0 +1,57 @@
+{
+  "central_witness": {
+    "losses": [
+      [
+        0.25,
+        0.7222222222222221
+      ],
+      [
+        1.1609440977630892,
+        9.86076131526264e-32
+      ]
+    ],
+    "adaptive": 0.125,
+    "fixed": 0.36111111111111105,
+    "gap": 0.23611111111111105
+  },
+  "finite_selection": {
+    "random_integer_tables": 4000,
+    "uniform_error": 0.1
+  },
+  "graph_contraction": {
+    "connected_simple_graphs": 772,
+    "connected_partitions": 19353,
+    "max_vertices": 5
+  },
+  "linear_leakage": {
+    "trials": 250,
+    "max_identity_error": 5.067128560384823e-13,
+    "max_bound_ratio": 0.8972033459807307
+  },
+  "rank_orientation": {
+    "trials": 500,
+    "common_ambient_dimension": 10
+  },
+  "nonlinear_leakage": {
+    "time_points": 31,
+    "one_sided_lipschitz": 0,
+    "solver": "scipy.solve_ivp"
+  },
+  "parity_marginals": {
+    "dimensions_tested": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "kernel_gram": {
+    "inputs": 20,
+    "features": 7,
+    "minimum_eigenvalue": -5.648368200511498e-15
+  },
+  "scope": "Selected finite numerical and exhaustive checks; not a proof of all manuscript statements or external peer review."
+}

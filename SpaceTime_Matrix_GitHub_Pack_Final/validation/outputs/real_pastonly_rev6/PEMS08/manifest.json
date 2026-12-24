@@ -1,0 +1,235 @@
+{
+  "name": "PEMS08",
+  "shape": [
+    17856,
+    170
+  ],
+  "eligible": 145,
+  "selected": 8,
+  "cutoffs": [
+    7142,
+    12499,
+    14284
+  ],
+  "stride": 12,
+  "horizon": 3,
+  "patches": [
+    {
+      "center": 0,
+      "nodes": [
+        0,
+        16,
+        3,
+        52,
+        14,
+        30,
+        22,
+        4
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 10,
+      "spatial_candidate_faces": 14,
+      "thresholds": [
+        0.15848914036642955,
+        0.051894426041082645,
+        0.06203644827935889,
+        0.01530093938976809
+      ],
+      "control_unchanged": 1972,
+      "control_total": 2974
+    },
+    {
+      "center": 21,
+      "nodes": [
+        21,
+        29,
+        90,
+        165,
+        132,
+        137,
+        20,
+        101
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 10,
+      "spatial_candidate_faces": 13,
+      "thresholds": [
+        0.13587646012157908,
+        0.05605104376579043,
+        0.0400060300008164,
+        0.031013515514432672
+      ],
+      "control_unchanged": 1971,
+      "control_total": 2974
+    },
+    {
+      "center": 41,
+      "nodes": [
+        41,
+        42,
+        169,
+        40,
+        117,
+        124,
+        28,
+        43
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 11,
+      "spatial_candidate_faces": 20,
+      "thresholds": [
+        0.12617601000209905,
+        0.06802685727073549,
+        0.056722335362654794,
+        0.011260383514418475
+      ],
+      "control_unchanged": 1970,
+      "control_total": 2974
+    },
+    {
+      "center": 64,
+      "nodes": [
+        64,
+        63,
+        61,
+        71,
+        150,
+        73,
+        53,
+        51
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 8,
+      "spatial_candidate_faces": 9,
+      "thresholds": [
+        0.1121318525340359,
+        0.0322962873743749,
+        0.06924978742098428,
+        0.029673459847644287
+      ],
+      "control_unchanged": 2091,
+      "control_total": 2974
+    },
+    {
+      "center": 96,
+      "nodes": [
+        96,
+        145,
+        118,
+        94,
+        115,
+        140,
+        86,
+        112
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 8,
+      "spatial_candidate_faces": 9,
+      "thresholds": [
+        0.16342795176768135,
+        0.057178750406818746,
+        0.037960951084618354,
+        0.025856139197545033
+      ],
+      "control_unchanged": 2240,
+      "control_total": 2974
+    },
+    {
+      "center": 123,
+      "nodes": [
+        123,
+        121,
+        140,
+        118,
+        145,
+        96,
+        115,
+        94
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 8,
+      "spatial_candidate_faces": 9,
+      "thresholds": [
+        0.1936880403704475,
+        0.052764263533261836,
+        0.030255939029313617,
+        0.025306152636605617
+      ],
+      "control_unchanged": 2049,
+      "control_total": 2974
+    },
+    {
+      "center": 147,
+      "nodes": [
+        147,
+        37,
+        148,
+        146,
+        104,
+        92,
+        89,
+        15
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 11,
+      "spatial_candidate_faces": 22,
+      "thresholds": [
+        0.18350776027903568,
+        0.06819323079927511,
+        0.040930916146916074,
+        0.019569399910054464
+      ],
+      "control_unchanged": 1526,
+      "control_total": 2974
+    },
+    {
+      "center": 169,
+      "nodes": [
+        169,
+        40,
+        41,
+        28,
+        42,
+        124,
+        117,
+        13
+      ],
+      "mechanism_rows": 594,
+      "fit_rows": 446,
+      "validation_rows": 149,
+      "test_rows": 297,
+      "spatial_candidate_edges": 15,
+      "spatial_candidate_faces": 31,
+      "thresholds": [
+        0.13334912475298907,
+        0.06398465932110954,
+        0.06772384313009384,
+        0.05523687998393549
+      ],
+      "control_unchanged": 1778,
+      "control_total": 2974
+    }
+  ],
+  "note": "Learned predictive associations, not physical entanglement. Shared traffic source."
+}
